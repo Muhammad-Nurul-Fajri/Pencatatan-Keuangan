@@ -27,7 +27,7 @@ if (isset($_POST['simpan'])) {
 
             echo "<script>
             alert('Data berhasil disimpan');
-            window.location='index.php';
+            window.location='dashboard.php';
             </script>";
         }
     }
@@ -44,7 +44,7 @@ if (isset($_GET['hapus'])) {
 
     echo "<script>
     alert('Data berhasil dihapus');
-    window.location='index.php';
+    window.location='dashboard.php';
     </script>";
 }
 // Hapus data end
@@ -221,7 +221,7 @@ ORDER BY tanggal DESC,id DESC
                                 name="filter">
                                 Filter
                             </button>
-                            <a href="index.php"
+                            <a href="dashboard.php"
                                 class="btn btn-secondary">
                                 Reset
                             </a>
